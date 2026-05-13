@@ -1,0 +1,6 @@
+{
+  "name": "AdMorph AI",
+  "description": "Generate and iterate on 10 targeted ad variants from a single original ad using a dynamic swipe-to-choose interface, powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
